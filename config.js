@@ -1,0 +1,1 @@
+// Set only public Supabase URL and publishable key after provisioning.\nexport const SUPABASE_URL = '';\nexport const SUPABASE_KEY = '';\n
